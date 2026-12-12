@@ -1,0 +1,116 @@
+.heading {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  padding: 3rem 1rem;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+}
+
+.items {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) auto 6rem auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.picture {
+  width: 4.5rem;
+  height: 4.5rem;
+  object-fit: contain;
+}
+
+.title {
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.each {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.lineTotal {
+  font-weight: 700;
+  text-align: right;
+}
+
+.remove {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: none;
+  color: var(--danger);
+  cursor: pointer;
+}
+
+.remove:hover {
+  border-color: var(--danger);
+}
+
+.summary {
+  display: grid;
+  justify-items: end;
+  gap: 0.4rem;
+  margin-top: 1.25rem;
+}
+
+.total {
+  font-size: 1.3rem;
+}
+
+.summaryActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 700px) {
+  .item {
+    grid-template-columns: 4rem minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      'picture details details details'
+      'quantity quantity total remove';
+    gap: 0.75rem;
+  }
+
+  .picture {
+    grid-area: picture;
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .details {
+    grid-area: details;
+  }
+
+  .quantity {
+    grid-area: quantity;
+  }
+
+  .lineTotal {
+    grid-area: total;
+    text-align: right;
+  }
+
+  .remove {
+    grid-area: remove;
+  }
+}

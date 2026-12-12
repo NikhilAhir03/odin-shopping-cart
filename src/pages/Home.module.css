@@ -1,0 +1,46 @@
+.hero {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  background: var(--accent-soft);
+}
+
+.hero h1 {
+  max-width: 22ch;
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  line-height: 1.15;
+  color: var(--accent-dark);
+}
+
+.hero p {
+  max-width: 50ch;
+  font-size: 1.1rem;
+}
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.point {
+  padding: 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.point h2 {
+  margin-bottom: 0.25rem;
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 2rem 1.25rem;
+  }
+}

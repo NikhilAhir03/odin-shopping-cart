@@ -1,0 +1,47 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.picture {
+  display: grid;
+  place-items: center;
+  height: 11rem;
+}
+
+.picture img {
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.title {
+  flex: 1;
+  font-size: 1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.price {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.message {
+  min-height: 1.4rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}

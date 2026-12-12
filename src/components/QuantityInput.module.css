@@ -1,0 +1,33 @@
+.quantity {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.step {
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.step:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+
+.step:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.input {
+  width: 3rem;
+  border: 0;
+  border-inline: 1px solid var(--line);
+  background: none;
+  text-align: center;
+}
